@@ -1,4 +1,23 @@
-# ESP32 Local AI Chatbot
+<p align="center"><img src="docs/branding/banner.svg" alt="Osiris — ESP32 Local AI Chatbot" width="100%"></p>
+
+<p align="center"><strong>Freedom to build intelligence on your own hardware.</strong></p>
+
+<p align="center">
+  <img alt="ESP32-S3" src="https://img.shields.io/badge/target-ESP32--S3-146a83">
+  <img alt="Firmware: PlatformIO" src="https://img.shields.io/badge/firmware-PlatformIO-c19c61">
+  <img alt="Host: Linux or macOS" src="https://img.shields.io/badge/host-Linux%20%7C%20macOS-24465b">
+  <img alt="Modes: Cloud and host-assisted" src="https://img.shields.io/badge/modes-cloud%20%7C%20host--assisted-398594">
+</p>
+
+<p align="center">
+  <a href="docs/desktop.md">Desktop Edition</a> ·
+  <a href="docs/boards.md">Boards &amp; Flashing</a> ·
+  <a href="docs/crowpanel7.md">CrowPanel 7</a> ·
+  <a href="host/README.md">Host Voice Agent</a> ·
+  <a href="#quick-start">Quick Start</a>
+</p>
+
+---
 
 **Osiris: an ESP32-S3 voice assistant with standalone cloud and host-assisted modes.**
 
