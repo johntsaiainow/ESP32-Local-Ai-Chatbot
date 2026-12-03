@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+<title id="t">Osiris — ESP32 Local AI Chatbot</title><desc id="d">Midnight-blue hardware blueprint with gold and turquoise circuitry, a microcontroller and expressive AI face.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172b"/><stop offset=".65" stop-color="#0a2d43"/><stop offset="1" stop-color="#071b29"/></linearGradient><linearGradient id="gold"><stop stop-color="#f9dfad"/><stop offset="1" stop-color="#c5a16e"/></linearGradient><radialGradient id="halo"><stop stop-color="#27c4da" stop-opacity=".3"/><stop offset="1" stop-color="#27c4da" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="400" fill="url(#bg)"/><circle cx="205" cy="194" r="216" fill="url(#halo)"/>
+<g stroke="#5bd2e0" opacity=".16" fill="none" stroke-width="1.5"><path d="M0 75 H105 L145 115 H310 M0 325 H95 L143 278 H313 M1280 76 H1150 L1100 128 H999 M1280 330 H1150 L1100 280 H995"/><circle cx="145" cy="115" r="5"/><circle cx="143" cy="278" r="5"/></g>
+<g transform="translate(95 57)">
+<rect x="0" y="0" width="286" height="286" rx="55" fill="#102c40" stroke="#dfb973" stroke-width="4"/>
+<rect x="38" y="39" width="210" height="207" rx="35" fill="#081b2d" stroke="#62c3d3" stroke-width="5"/>
+<g stroke="#67cbd7" stroke-width="7" stroke-linecap="round"><path d="M66 3 V38 M120 3 V38 M174 3 V38 M228 3 V38 M66 248 V283 M120 248 V283 M174 248 V283 M228 248 V283 M3 72 H38 M3 128 H38 M3 184 H38 M3 236 H38 M248 72 H283 M248 128 H283 M248 184 H283 M248 236 H283"/></g>
+<path d="M84 105 Q109 85 131 105 M159 105 Q183 85 204 105" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/><path d="M102 163 Q143 203 185 163" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/><circle cx="81" cy="150" r="6" fill="#62c3d3"/><circle cx="205" cy="150" r="6" fill="#62c3d3"/><g fill="#d7b979"><circle cx="270" cy="25" r="5"/><circle cx="20" cy="261" r="5"/></g>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif"><text x="455" y="120" font-weight="bold" font-size="67" fill="#f6dfa9">OSIRIS</text><text x="459" y="167" font-weight="bold" font-size="32" fill="#e4eef0">ESP32 Local AI Chatbot</text><path d="M459 190 H1160" stroke="#cca76a" opacity=".85" stroke-width="2"/><text x="459" y="238" font-size="21" fill="#71d6e1">ESP32-S3  ·  VOICE  ·  EMOJI  ·  LOCAL AI</text><text x="459" y="281" font-size="19" fill="#bdd7dd">Standalone cloud or host-assisted intelligence</text><text x="459" y="328" font-size="17" fill="#d5b57a">Open hardware experimentation · Freedom to choose</text></g>
+</svg>
